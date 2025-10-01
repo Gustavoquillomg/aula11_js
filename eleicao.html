@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+    <html lang="pt-br">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>if else aninhados</title>
+            <script>
+                function votar(){
+                    var idade = parseInt(document.getElementById("idade").value);
+                    if(idade<16){
+                        alert("Você é muito jovem para votar!");
+                    }
+                    else{
+                        if(idade<18){
+                            alert("Seu voto é facultativo!");
+                        }
+                        else{
+                            if(idade>=65){
+                                alert("Seu voto é facultativo!!");
+                            }
+                            else{
+                                alert("Seu voto é obrigatório!!");
+                            }
+                        }
+                    }
+
+                }
+            </script>
+        </head>
+        <body>
+            <h4>Digite a sua idade por favor!!</h4>
+            <input type="number" id="idade">
+            <button onclick="votar()">OK</button>
+        </body>
+    </html>
